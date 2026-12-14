@@ -2,7 +2,7 @@
 
 # Switchyard
 
-Switchyard is a Claude Code agent orchestrator that automates software development workflows through GitHub Projects v2 Kanban boards. It monitors boards for issue movement, routes work to specialized AI agents, executes agents in isolated Docker containers, and progresses issues through configurable SDLC pipelines — from requirements analysis through implementation, code review, and testing.
+Switchyard is a Claude Code agent orchestrator that automates software development workflows through GitHub Projects v2 Kanban boards. It monitors boards for issue movement, routes work to specialized AI agents, executes agents in isolated Docker containers, and progresses issues through configurable SDLC pipelines — from requirements analysis through implementation, code review, and testing. It is for developers experimenting with agent-driven development, and it is an experiment itself rather than a production system.
 
 ## How it works
 
@@ -41,11 +41,11 @@ flowchart TD
     OB -->|"serve data"| UI
 ```
 
-## Architecture overview
+## Background
 
-This project was not architected so much as it evolved organically from a simple proof of concept into a more robust system. The baseline was a simple Claude Code agent orchestrator with containerization and defined workflow support driven by GitHub Projects v2. The idea is to be able to (fairly well) investigate / spec / design / build software without being in an editor, to allow the human in the loop to stay at the context level. It is really intended to be a reference implementation and playground for experimentation, not a production-grade system. That said, it works reasonably well.
+The aim is to support investigating, specifying, designing and building software from issues on a board while the person stays at the level of context and review rather than in an editor. It grew from a small proof of concept into a working system, and it is a reference implementation and playground for experiments, not a production-grade system.
 
-The obvious limitaions are that it's hard-wired into github and claude code. The "fix" for that I've been working on is to use this foothold and fold the learnings from this into a more modular and extensible framework: [codetoreum](https://github.com/tinkermonkey/codetoreum/). Because this system is inherently complicated, I'm focussing that project on a simulation-first hexagonal architecture approach, which will allow for much more rigorous testing and iteration on the core abstractions without needing to run the full stack, while also making it easier to swap out components (e.g., add support for other LLM providers, or other VCS / project management platforms).
+Its main limits are that it is tied to GitHub and to Claude Code. What it taught is being carried into [Codetoreum](https://github.com/tinkermonkey/codetoreum/), a simulation-first rebuild with a hexagonal (ports and adapters) architecture, so the core can be tested without the full stack and components such as the LLM provider or the project tracker can be swapped. Changes here are kept small and practical in the meantime.
 
 ## Key capabilities
 
@@ -60,9 +60,7 @@ The obvious limitaions are that it's hard-wired into github and claude code. The
 - **Automated dev environment setup** with dynamic Docker image building based on project tech stack
 - **Self-reflection for each pipeline run** claude code generates a report at the end of each run analyzing what went well, what went poorly, and how to improve in the future, broken down for the project being worked on and the orchestrator itself
 
-## Roadmap and future enhancements
-
-Well, the roadmap is really to fold the learnings from this project into the more modular and extensible framework in [codetoreum](https://github.com/tinkermonkey/codetoreum/). It's a balance of continuing to iterate and improve this codebase vs. building the next one, but the changes going into this codebase are very tactical to make it good enough for the moment.
+## Components
 
 ### Key components
 
@@ -88,14 +86,15 @@ Well, the roadmap is really to fold the learnings from this project into the mor
 | `redis` | 6379 | Task queue and state |
 | `elasticsearch` | 9200 | Metrics, logs, event storage |
 | `log-collector` | — | Batches logs from Redis into Elasticsearch |
-| `browserless` | 3080 | Headless Chromium for agents that need web access |
+| `otel-collector` | 13133 (health) | OpenTelemetry collector |
+| `switchyard-mcp` | 5002 (127.0.0.1 by default) | MCP server for managing issues and diagnosing pipeline runs, with a bearer token in `SWITCHYARD_MCP_TOKEN` |
 
 ## Prerequisites
 
 - Docker and Docker Compose (rootful Docker; rootless is not supported)
 - A GitHub account with a Personal Access Token or GitHub App
   - PAT requires `repo` and `project` scopes
-  - GitHub App is recommended for bot attribution and better rate limits (see `documentation/github_app_setup.md`)
+  - GitHub App is recommended for bot attribution and better rate limits (see `documentation/github-authentication.md`)
 - An Anthropic API key or Claude Code OAuth token
 - An SSH key at `~/.ssh/id_ed25519` for git operations inside agent containers
 - The orchestrator expects to run from a directory whose parent contains both `switchyard/` and the managed project checkouts. The parent directory is mounted as `/workspace` in the container.
@@ -111,7 +110,7 @@ Well, the roadmap is really to fold the learnings from this project into the mor
 ### 1. Clone the repository
 
 ```bash
-git clone git@github.com:<your-org>/switchyard.git
+git clone git@github.com:tinkermonkey/switchyard.git
 cd switchyard
 ```
 
@@ -271,3 +270,11 @@ make test-coverage
 | Repair cycle | `documentation/repair-cycle-architecture.md` |
 | Debugging | `documentation/debugging.md` |
 | Developer reference | `CLAUDE.md` |
+
+## Contributing
+
+Issues and pull requests are welcome at [tinkermonkey/switchyard](https://github.com/tinkermonkey/switchyard/issues). Run `make test` before sending a change. New work on the ideas behind Switchyard mostly happens in [Codetoreum](https://github.com/tinkermonkey/codetoreum/).
+
+## License
+
+This repository has no license file yet, so no license is granted to reuse the code. Open an issue if you need one.
