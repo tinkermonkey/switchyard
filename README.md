@@ -277,4 +277,4 @@ Issues and pull requests are welcome at [tinkermonkey/switchyard](https://github
 
 ## License
 
-This repository has no license file yet, so no license is granted to reuse the code. Open an issue if you need one.
+Switchyard is released under the [MIT License](LICENSE).
