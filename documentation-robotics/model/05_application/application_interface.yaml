@@ -5,11 +5,10 @@ application.applicationinterface.observability-rest-api:
   type: applicationinterface
   layer_id: application
   name: Observability REST API
-  description: "REST endpoints served on port 5001: /health, /agents/active,
-    /history, /claude-logs-history, /current-pipeline, /pipeline-run-events,
-    /active-pipeline-runs, /api/circuit-breakers, /api/projects"
+  description: "REST endpoints served on port 5001: /health, /agents/active, /history, /claude-logs-history, /current-pipeline, /pipeline-run-events, /active-pipeline-runs, /api/circuit-breakers, /api/projects"
   attributes:
-    protocol: REST
+    protocol: HTTP
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -26,11 +25,10 @@ application.applicationinterface.observability-web-socket:
   type: applicationinterface
   layer_id: application
   name: Observability WebSocket
-  description: Socket.IO WebSocket interface served on port 5001 that pushes
-    real-time agent events, pipeline state changes, and log streams to connected
-    web UI clients
+  description: Socket.IO WebSocket interface served on port 5001 that pushes real-time agent events, pipeline state changes, and log streams to connected web UI clients
   attributes:
     protocol: WebSocket
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
@@ -47,11 +45,10 @@ application.applicationinterface.git-hub-graph-ql-api-interface:
   type: applicationinterface
   layer_id: application
   name: GitHub GraphQL API Interface
-  description: "GraphQL client interface for GitHub API v4 operations: project
-    board queries, discussion management, issue mutations, and board
-    reconciliation"
+  description: "GraphQL client interface for GitHub API v4 operations: project board queries, discussion management, issue mutations, and board reconciliation"
   attributes:
     protocol: GraphQL
+    interfaceType: api
   source_reference:
     provenance: extracted
     locations:
