@@ -5,8 +5,7 @@ motivation.outcome.autonomous-feature-development-end-to-end:
   type: outcome
   layer_id: motivation
   name: Autonomous Feature Development End-to-End
-  description: Issues move from Backlog to Staged with full code implementation,
-    review, and testing without human intervention
+  description: Issues move from Backlog to Staged with full code implementation, review, and testing without human intervention
   attributes:
     status: in-progress
   source_reference:
@@ -25,8 +24,7 @@ motivation.outcome.stable-multi-project-orchestration:
   type: outcome
   layer_id: motivation
   name: Stable Multi-Project Orchestration
-  description: Multiple projects run concurrent pipelines reliably with lock-based
-    serialization and crash recovery
+  description: Multiple projects run concurrent pipelines reliably with lock-based serialization and crash recovery
   attributes:
     status: in-progress
   source_reference:

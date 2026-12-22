@@ -5,8 +5,7 @@ business.product.claude-code-agent-orchestrator:
   type: product
   layer_id: business
   name: Claude Code Agent Orchestrator
-  description: Autonomous AI development system that manages full SDLC pipelines
-    via GitHub Projects Kanban boards
+  description: Autonomous AI development system that manages full SDLC pipelines via GitHub Projects Kanban boards
   source_reference:
     provenance: extracted
     locations:

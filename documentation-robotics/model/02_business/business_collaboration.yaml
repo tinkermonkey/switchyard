@@ -5,8 +5,7 @@ business.businesscollaboration.maker-checker-review-collaboration:
   type: businesscollaboration
   layer_id: business
   name: Maker-Checker Review Collaboration
-  description: Collaborative interaction between maker agent (SSE) and checker
-    agent (code_reviewer) through iterative review cycles
+  description: Collaborative interaction between maker agent (SSE) and checker agent (code_reviewer) through iterative review cycles
   source_reference:
     provenance: extracted
     locations:

@@ -5,9 +5,7 @@ motivation.meaning.autonomous-ai-development-partnership:
   type: meaning
   layer_id: motivation
   name: Autonomous AI Development Partnership
-  description: AI agents are partners in the development process, not merely
-    tools; the system enables a new modality of human-AI collaborative software
-    engineering
+  description: AI agents are partners in the development process, not merely tools; the system enables a new modality of human-AI collaborative software engineering
   source_reference:
     provenance: extracted
     locations:

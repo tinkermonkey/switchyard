@@ -1,3 +1,22 @@
+motivation.goal.fault-tolerant-pipeline-recovery:
+  id: c6c13691-42f0-4afc-8225-9950670cdcc2
+  path: motivation.goal.fault-tolerant-pipeline-recovery
+  spec_node_id: motivation.goal
+  type: goal
+  layer_id: motivation
+  name: Fault-Tolerant Pipeline Recovery
+  description: Recover from container crashes, API failures, and orchestrator restarts without losing pipeline state
+  attributes:
+    priority: high
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: state_management/manager.py
+        symbol: StateManager.checkpoint
+  metadata:
+    created_at: 2026-03-24T00:30:07.722Z
+    updated_at: 2026-03-24T00:30:07.722Z
+    version: 1
 motivation.goal.fully-autonomous-sdlc-execution:
   id: 1761551e-d21b-4a59-95e4-deb4b3ec7ede
   path: motivation.goal.fully-autonomous-sdlc-execution
@@ -5,8 +24,7 @@ motivation.goal.fully-autonomous-sdlc-execution:
   type: goal
   layer_id: motivation
   name: Fully Autonomous SDLC Execution
-  description: Execute complete software development lifecycle from issue to
-    staged PR without human intervention
+  description: Execute complete software development lifecycle from issue to staged PR without human intervention
   attributes:
     priority: critical
   source_reference:
@@ -25,8 +43,7 @@ motivation.goal.git-hub-native-developer-experience:
   type: goal
   layer_id: motivation
   name: GitHub-Native Developer Experience
-  description: Pipeline initiation and monitoring exclusively through GitHub
-    project boards; no separate tooling required
+  description: Pipeline initiation and monitoring exclusively through GitHub project boards; no separate tooling required
   attributes:
     priority: high
   source_reference:
@@ -45,8 +62,7 @@ motivation.goal.multi-project-parallel-pipeline-management:
   type: goal
   layer_id: motivation
   name: Multi-Project Parallel Pipeline Management
-  description: Support concurrent pipelines across multiple projects with proper
-    serialization and isolation
+  description: Support concurrent pipelines across multiple projects with proper serialization and isolation
   attributes:
     priority: high
   source_reference:
@@ -58,26 +74,6 @@ motivation.goal.multi-project-parallel-pipeline-management:
     created_at: 2026-03-24T00:30:07.162Z
     updated_at: 2026-03-24T00:30:07.162Z
     version: 1
-motivation.goal.fault-tolerant-pipeline-recovery:
-  id: c6c13691-42f0-4afc-8225-9950670cdcc2
-  path: motivation.goal.fault-tolerant-pipeline-recovery
-  spec_node_id: motivation.goal
-  type: goal
-  layer_id: motivation
-  name: Fault-Tolerant Pipeline Recovery
-  description: Recover from container crashes, API failures, and orchestrator
-    restarts without losing pipeline state
-  attributes:
-    priority: high
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: state_management/manager.py
-        symbol: StateManager.checkpoint
-  metadata:
-    created_at: 2026-03-24T00:30:07.722Z
-    updated_at: 2026-03-24T00:30:07.722Z
-    version: 1
 motivation.goal.transparent-execution-observability:
   id: 95dc79b0-cd7e-4c5d-90d0-353630b9b8fd
   path: motivation.goal.transparent-execution-observability
@@ -85,8 +81,7 @@ motivation.goal.transparent-execution-observability:
   type: goal
   layer_id: motivation
   name: Transparent Execution Observability
-  description: Full visibility into agent execution, pipeline state, and system
-    health through web UI and metrics
+  description: Full visibility into agent execution, pipeline state, and system health through web UI and metrics
   attributes:
     priority: medium
   source_reference:

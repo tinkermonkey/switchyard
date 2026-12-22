@@ -5,8 +5,7 @@ business.businessinterface.git-hub-kanban-board:
   type: businessinterface
   layer_id: business
   name: GitHub Kanban Board
-  description: GitHub Projects v2 board as the primary interface between human
-    operators and the pipeline system
+  description: GitHub Projects v2 board as the primary interface between human operators and the pipeline system
   source_reference:
     provenance: extracted
     locations:
@@ -23,8 +22,7 @@ business.businessinterface.observability-web-dashboard:
   type: businessinterface
   layer_id: business
   name: Observability Web Dashboard
-  description: React web UI providing real-time pipeline status, agent activity,
-    and historical metrics
+  description: React web UI providing real-time pipeline status, agent activity, and historical metrics
   source_reference:
     provenance: extracted
     locations:
@@ -41,8 +39,7 @@ business.businessinterface.rest-health-and-control-api:
   type: businessinterface
   layer_id: business
   name: REST Health and Control API
-  description: HTTP API on port 5001 for health checks, agent kill controls, and
-    pipeline inspection
+  description: HTTP API on port 5001 for health checks, agent kill controls, and pipeline inspection
   source_reference:
     provenance: extracted
     locations:

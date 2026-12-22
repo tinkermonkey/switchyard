@@ -5,8 +5,7 @@ motivation.assessment.docker-in-docker-stability-risk:
   type: assessment
   layer_id: motivation
   name: Docker-in-Docker Stability Risk
-  description: Rootful Docker-in-Docker dependency creates security surface;
-    rootless alternative not yet viable
+  description: Rootful Docker-in-Docker dependency creates security surface; rootless alternative not yet viable
   attributes:
     assessmentType: risk
   source_reference:
@@ -25,8 +24,7 @@ motivation.assessment.single-instance-scalability-gap:
   type: assessment
   layer_id: motivation
   name: Single-Instance Scalability Gap
-  description: Pipeline lock assumes single orchestrator instance; horizontal
-    scaling would require distributed lock coordination
+  description: Pipeline lock assumes single orchestrator instance; horizontal scaling would require distributed lock coordination
   attributes:
     assessmentType: gap
   source_reference:
