@@ -5,15 +5,11 @@ api.openapidocument.observability-server-api:
   type: openapidocument
   layer_id: api
   name: Observability Server API
-  description: REST and WebSocket API provided by the observability server on port
-    5001 for monitoring agent execution, pipeline state, system health, and
-    real-time event streaming
+  description: REST and WebSocket API provided by the observability server on port 5001 for monitoring agent execution, pipeline state, system health, and real-time event streaming
   attributes:
     openapi: 3.0.3
     info: Switchyard Observability API v1.0.0
-    paths: /health /agents/active /history /claude-logs-history /current-pipeline
-      /pipeline-run-events /active-pipeline-runs /api/circuit-breakers
-      /api/projects /agents/kill/:name
+    paths: /health /agents/active /history /claude-logs-history /current-pipeline /pipeline-run-events /active-pipeline-runs /api/circuit-breakers /api/projects /agents/kill/:name
   source_reference:
     provenance: extracted
     locations:

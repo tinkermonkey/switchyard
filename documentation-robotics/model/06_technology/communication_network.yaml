@@ -5,9 +5,7 @@ technology.communicationnetwork.orchestrator-docker-network:
   type: communicationnetwork
   layer_id: technology
   name: Orchestrator Docker Network
-  description: "orchestrator-net bridge network in Docker Compose connecting all
-    services: redis, orchestrator, observability-server, web-ui, log-collector,
-    browserless, and elasticsearch"
+  description: "orchestrator-net bridge network in Docker Compose connecting all services: redis, orchestrator, observability-server, web-ui, log-collector, browserless, and elasticsearch"
   attributes:
     networkType: intranet
   source_reference:
@@ -26,9 +24,7 @@ technology.communicationnetwork.public-internet:
   type: communicationnetwork
   layer_id: technology
   name: Public Internet
-  description: Public internet connectivity used by agents to reach GitHub API,
-    Anthropic API, and Context7 MCP server; also used for web UI browser access
-    on port 3000
+  description: Public internet connectivity used by agents to reach GitHub API, Anthropic API, and Context7 MCP server; also used for web UI browser access on port 3000
   attributes:
     networkType: internet
   source_reference:

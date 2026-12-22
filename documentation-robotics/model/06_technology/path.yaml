@@ -5,9 +5,7 @@ technology.path.host-to-container-volume-mount:
   type: path
   layer_id: technology
   name: Host-to-Container Volume Mount
-  description: "Docker volume mount binding host directories into containers:
-    ..:/workspace, ./:/app, ~/.ssh, ~/.gitconfig, ~/.orchestrator, and
-    /var/run/docker.sock"
+  description: "Docker volume mount binding host directories into containers: ..:/workspace, ./:/app, ~/.ssh, ~/.gitconfig, ~/.orchestrator, and /var/run/docker.sock"
   attributes:
     pathType: bidirectional
   source_reference:

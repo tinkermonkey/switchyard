@@ -5,8 +5,7 @@ security.countermeasure.circuit-breaker-rate-limit-protection:
   type: countermeasure
   layer_id: security
   name: Circuit Breaker Rate Limit Protection
-  description: Three-state circuit breaker prevents cascading failures when GitHub
-    API rate limit is exhausted
+  description: Three-state circuit breaker prevents cascading failures when GitHub API rate limit is exhausted
   attributes:
     type: technical
     effectiveness: high
@@ -20,6 +19,27 @@ security.countermeasure.circuit-breaker-rate-limit-protection:
     created_at: 2026-03-24T00:25:27.482Z
     updated_at: 2026-03-24T00:25:27.482Z
     version: 1
+security.countermeasure.docker-gid-group-membership-control:
+  id: a38e03c2-d342-4da0-9483-65f8419ba6c1
+  path: security.countermeasure.docker-gid-group-membership-control
+  spec_node_id: security.countermeasure
+  type: countermeasure
+  layer_id: security
+  name: Docker GID Group Membership Control
+  description: Orchestrator user added to Docker group using host GID to control Docker socket access
+  attributes:
+    type: operational
+    effectiveness: medium
+    implemented: true
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: Dockerfile
+        symbol: DOCKER_GID
+  metadata:
+    created_at: 2026-03-24T00:25:29.569Z
+    updated_at: 2026-03-24T00:25:29.569Z
+    version: 1
 security.countermeasure.docker-workspace-scope-isolation:
   id: a03aa76c-9b8a-4f89-91f0-2097d5a15f7f
   path: security.countermeasure.docker-workspace-scope-isolation
@@ -27,8 +47,7 @@ security.countermeasure.docker-workspace-scope-isolation:
   type: countermeasure
   layer_id: security
   name: Docker Workspace Scope Isolation
-  description: Volume mounts restrict agent container filesystem access to
-    /workspace/<project> and read-only SSH
+  description: Volume mounts restrict agent container filesystem access to /workspace/<project> and read-only SSH
   attributes:
     type: technical
     effectiveness: high
@@ -70,8 +89,7 @@ security.countermeasure.read-only-ssh-key-mount:
   type: countermeasure
   layer_id: security
   name: Read-Only SSH Key Mount
-  description: SSH private key mounted as read-only (:ro) so containers cannot
-    modify host credentials
+  description: SSH private key mounted as read-only (:ro) so containers cannot modify host credentials
   attributes:
     type: technical
     effectiveness: medium
@@ -84,26 +102,4 @@ security.countermeasure.read-only-ssh-key-mount:
   metadata:
     created_at: 2026-03-24T00:25:29.033Z
     updated_at: 2026-03-24T00:25:29.033Z
-    version: 1
-security.countermeasure.docker-gid-group-membership-control:
-  id: a38e03c2-d342-4da0-9483-65f8419ba6c1
-  path: security.countermeasure.docker-gid-group-membership-control
-  spec_node_id: security.countermeasure
-  type: countermeasure
-  layer_id: security
-  name: Docker GID Group Membership Control
-  description: Orchestrator user added to Docker group using host GID to control
-    Docker socket access
-  attributes:
-    type: operational
-    effectiveness: medium
-    implemented: true
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: Dockerfile
-        symbol: DOCKER_GID
-  metadata:
-    created_at: 2026-03-24T00:25:29.569Z
-    updated_at: 2026-03-24T00:25:29.569Z
     version: 1

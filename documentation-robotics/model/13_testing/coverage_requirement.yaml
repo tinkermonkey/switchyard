@@ -5,8 +5,7 @@ testing.coveragerequirement.pipeline-stage-path-coverage:
   type: coveragerequirement
   layer_id: testing
   name: Pipeline Stage Path Coverage
-  description: Each pipeline stage must have tests covering happy path,
-    failure/retry, and circuit breaker interaction paths
+  description: Each pipeline stage must have tests covering happy path, failure/retry, and circuit breaker interaction paths
   attributes:
     coverageCriteria: path-coverage
     priority: high
@@ -26,8 +25,7 @@ testing.coveragerequirement.review-cycle-partition-coverage:
   type: coveragerequirement
   layer_id: testing
   name: Review Cycle Partition Coverage
-  description: "Review cycle tests must cover all partition values: APPROVED,
-    NEEDS_REVISION, BLOCKED outcomes and iteration boundary (max_iterations)"
+  description: "Review cycle tests must cover all partition values: APPROVED, NEEDS_REVISION, BLOCKED outcomes and iteration boundary (max_iterations)"
   attributes:
     coverageCriteria: all-partitions
     priority: high

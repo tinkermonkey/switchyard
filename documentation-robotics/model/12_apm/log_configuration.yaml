@@ -5,9 +5,7 @@ apm.logconfiguration.orchestrator-json-logger:
   type: logconfiguration
   layer_id: apm
   name: Orchestrator JSON Logger
-  description: Python JSON structured logging using python-json-logger; all logs
-    formatted as JSON with timestamp, name, level, and message fields; written
-    to stdout and orchestrator_data/logs/orchestrator_all.log
+  description: Python JSON structured logging using python-json-logger; all logs formatted as JSON with timestamp, name, level, and message fields; written to stdout and orchestrator_data/logs/orchestrator_all.log
   attributes:
     serviceName: orchestrator
     minimumSeverity: INFO

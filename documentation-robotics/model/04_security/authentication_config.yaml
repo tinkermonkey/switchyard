@@ -47,8 +47,7 @@ security.authenticationconfig.ssh-key-authentication:
   type: authenticationconfig
   layer_id: security
   name: SSH Key Authentication
-  description: SSH private key mounted read-only into orchestrator container for
-    git operations
+  description: SSH private key mounted read-only into orchestrator container for git operations
   attributes:
     provider: local
     sessionTimeout: 0

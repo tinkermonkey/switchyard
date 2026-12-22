@@ -5,9 +5,7 @@ api.ratelimit.git-hub-api-rate-limit:
   type: ratelimit
   layer_id: api
   name: GitHub API Rate Limit
-  description: GitHub imposes 5000 points/hour for authenticated GraphQL requests;
-    the orchestrator tracks remaining quota via x-ratelimit-remaining headers
-    and applies exponential backoff
+  description: GitHub imposes 5000 points/hour for authenticated GraphQL requests; the orchestrator tracks remaining quota via x-ratelimit-remaining headers and applies exponential backoff
   attributes:
     requests: 5000
     window: 3600s

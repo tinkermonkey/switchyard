@@ -5,8 +5,7 @@ api.pathitem.agent-execution-paths:
   type: pathitem
   layer_id: api
   name: Agent Execution Paths
-  description: "Path group for agent container management: /agents/active (GET),
-    /agents/kill/:name (POST)"
+  description: "Path group for agent container management: /agents/active (GET), /agents/kill/:name (POST)"
   attributes:
     summary: Agent execution management
   source_reference:

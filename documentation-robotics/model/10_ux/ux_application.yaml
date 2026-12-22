@@ -5,9 +5,7 @@ ux.uxapplication.orchestrator-web-ui:
   type: uxapplication
   layer_id: ux
   name: Orchestrator Web UI
-  description: React 19 SPA served on port 3000 by Nginx; provides real-time
-    monitoring of agent execution, pipeline state, project health, metrics, and
-    circuit breakers via WebSocket and REST
+  description: React 19 SPA served on port 3000 by Nginx; provides real-time monitoring of agent execution, pipeline state, project health, metrics, and circuit breakers via WebSocket and REST
   attributes:
     channel: web
     version: 0.0.0

@@ -5,8 +5,7 @@ data-model.stringschema.iso8601-timestamp:
   type: stringschema
   layer_id: data-model
   name: ISO8601 Timestamp
-  description: UTC ISO8601 datetime string used consistently across all timestamps
-    in tasks, pipeline runs, locks, and events
+  description: UTC ISO8601 datetime string used consistently across all timestamps in tasks, pipeline runs, locks, and events
   attributes:
     format: date-time
     pattern: ^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}
@@ -26,9 +25,7 @@ data-model.stringschema.pipeline-run-id:
   type: stringschema
   layer_id: data-model
   name: Pipeline Run ID
-  description: UUID string identifying a pipeline run; used as tag across all
-    observability events, agent logs, and ES documents for cross-document
-    correlation
+  description: UUID string identifying a pipeline run; used as tag across all observability events, agent logs, and ES documents for cross-document correlation
   attributes:
     format: uuid
     pattern: ^[0-9a-f-]{36}$

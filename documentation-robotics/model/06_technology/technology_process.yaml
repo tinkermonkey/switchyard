@@ -5,9 +5,7 @@ technology.technologyprocess.docker-build-process:
   type: technologyprocess
   layer_id: technology
   name: Docker Build Process
-  description: docker build process that creates project-specific agent images
-    from Dockerfile.agent; executed by dev_environment_setup agent to provision
-    project dependencies
+  description: docker build process that creates project-specific agent images from Dockerfile.agent; executed by dev_environment_setup agent to provision project dependencies
   source_reference:
     provenance: extracted
     locations:
@@ -24,9 +22,7 @@ technology.technologyprocess.redis-stream-log-pipeline:
   type: technologyprocess
   layer_id: technology
   name: Redis Stream Log Pipeline
-  description: Async pipeline that writes structured events to Redis streams, then
-    log-collector batches and bulk-indexes them to Elasticsearch for pattern
-    analysis
+  description: Async pipeline that writes structured events to Redis streams, then log-collector batches and bulk-indexes them to Elasticsearch for pattern analysis
   source_reference:
     provenance: extracted
     locations:

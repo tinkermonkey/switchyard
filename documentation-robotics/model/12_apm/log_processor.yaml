@@ -5,9 +5,7 @@ apm.logprocessor.elasticsearch-log-indexer:
   type: logprocessor
   layer_id: apm
   name: Elasticsearch Log Indexer
-  description: Log collector service batches structured JSON events from Redis
-    streams and bulk-indexes them to Elasticsearch daily indices with batch size
-    50 and 5s timeout
+  description: Log collector service batches structured JSON events from Redis streams and bulk-indexes them to Elasticsearch daily indices with batch size 50 and 5s timeout
   attributes:
     type: batch
     order: 1

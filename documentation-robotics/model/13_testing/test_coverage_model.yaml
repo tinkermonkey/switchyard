@@ -5,9 +5,7 @@ testing.testcoveragemodel.orchestrator-test-suite:
   type: testcoveragemodel
   layer_id: testing
   name: Orchestrator Test Suite
-  description: Pytest-based test suite covering unit, integration, and end-to-end
-    tests; organized in tests/unit/, tests/integration/, and tests/e2e/
-    directories
+  description: Pytest-based test suite covering unit, integration, and end-to-end tests; organized in tests/unit/, tests/integration/, and tests/e2e/ directories
   attributes:
     version: "1.0"
     application: switchyard

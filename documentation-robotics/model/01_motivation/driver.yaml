@@ -1,23 +1,3 @@
-motivation.driver.developer-productivity-bottleneck:
-  id: fcdccc7d-8230-4d83-96cf-b8fe596961d8
-  path: motivation.driver.developer-productivity-bottleneck
-  spec_node_id: motivation.driver
-  type: driver
-  layer_id: motivation
-  name: Developer Productivity Bottleneck
-  description: Repetitive SDLC tasks (research, requirements, code review,
-    testing) consume significant developer time
-  attributes:
-    category: operational
-  source_reference:
-    provenance: extracted
-    locations:
-      - file: config/foundations/pipelines.yaml
-        symbol: planning_design
-  metadata:
-    created_at: 2026-03-24T00:29:55.020Z
-    updated_at: 2026-03-24T00:29:55.020Z
-    version: 1
 motivation.driver.ai-capability-advancement:
   id: 6a19b626-1a98-4c2a-8c63-e26cf3dc77a5
   path: motivation.driver.ai-capability-advancement
@@ -25,8 +5,7 @@ motivation.driver.ai-capability-advancement:
   type: driver
   layer_id: motivation
   name: AI Capability Advancement
-  description: Claude models (Opus, Sonnet, Haiku) now have sufficient capability
-    to execute complex SDLC stages autonomously
+  description: Claude models (Opus, Sonnet, Haiku) now have sufficient capability to execute complex SDLC stages autonomously
   attributes:
     category: technological
   source_reference:
@@ -38,6 +17,25 @@ motivation.driver.ai-capability-advancement:
     created_at: 2026-03-24T00:29:55.568Z
     updated_at: 2026-03-24T00:29:55.568Z
     version: 1
+motivation.driver.developer-productivity-bottleneck:
+  id: fcdccc7d-8230-4d83-96cf-b8fe596961d8
+  path: motivation.driver.developer-productivity-bottleneck
+  spec_node_id: motivation.driver
+  type: driver
+  layer_id: motivation
+  name: Developer Productivity Bottleneck
+  description: Repetitive SDLC tasks (research, requirements, code review, testing) consume significant developer time
+  attributes:
+    category: operational
+  source_reference:
+    provenance: extracted
+    locations:
+      - file: config/foundations/pipelines.yaml
+        symbol: planning_design
+  metadata:
+    created_at: 2026-03-24T00:29:55.020Z
+    updated_at: 2026-03-24T00:29:55.020Z
+    version: 1
 motivation.driver.git-hub-ecosystem-ubiquity:
   id: c7fb9a3f-7d35-49e1-b18a-37da45cd563b
   path: motivation.driver.git-hub-ecosystem-ubiquity
@@ -45,8 +43,7 @@ motivation.driver.git-hub-ecosystem-ubiquity:
   type: driver
   layer_id: motivation
   name: GitHub Ecosystem Ubiquity
-  description: GitHub Projects v2 and issue tracking are the standard workflow
-    interface for most development teams
+  description: GitHub Projects v2 and issue tracking are the standard workflow interface for most development teams
   attributes:
     category: strategic
   source_reference:
@@ -65,8 +62,7 @@ motivation.driver.software-delivery-speed-pressure:
   type: driver
   layer_id: motivation
   name: Software Delivery Speed Pressure
-  description: Competitive pressure to reduce time-to-production for features
-    while maintaining quality standards
+  description: Competitive pressure to reduce time-to-production for features while maintaining quality standards
   attributes:
     category: competitive
   source_reference:

@@ -5,9 +5,7 @@ data-store.namespace.orchestrator-data:
   type: namespace
   layer_id: data-store
   name: orchestrator_data
-  description: "Root directory namespace for all runtime data: state/checkpoints,
-    handoffs, logs, metrics; mounted in orchestrator container at
-    /app/orchestrator_data"
+  description: "Root directory namespace for all runtime data: state/checkpoints, handoffs, logs, metrics; mounted in orchestrator container at /app/orchestrator_data"
   source_reference:
     provenance: extracted
     locations:
@@ -24,8 +22,7 @@ data-store.namespace.stateprojects:
   type: namespace
   layer_id: data-store
   name: state/projects
-  description: "Project-scoped namespace for YAML state files:
-    pr_review_state.yaml per project; auto-managed, never edited manually"
+  description: "Project-scoped namespace for YAML state files: pr_review_state.yaml per project; auto-managed, never edited manually"
   source_reference:
     provenance: extracted
     locations:

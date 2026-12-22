@@ -5,9 +5,7 @@ technology.technologyfunction.git-hub-cli-execution:
   type: technologyfunction
   layer_id: technology
   name: GitHub CLI Execution
-  description: "gh CLI invoked via subprocess for GitHub operations: GraphQL
-    queries, REST calls, issue/PR management; supports GitHub App token
-    injection via GH_TOKEN env var"
+  description: "gh CLI invoked via subprocess for GitHub operations: GraphQL queries, REST calls, issue/PR management; supports GitHub App token injection via GH_TOKEN env var"
   source_reference:
     provenance: extracted
     locations:

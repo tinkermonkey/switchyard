@@ -5,9 +5,7 @@ apm.instrumentationconfig.agent-event-instrumentation:
   type: instrumentationconfig
   layer_id: apm
   name: Agent Event Instrumentation
-  description: Custom instrumentation emitting structured observability events for
-    agent lifecycle (start/complete/fail), tool calls, review cycle decisions,
-    and pipeline stage transitions to Redis pub/sub
+  description: Custom instrumentation emitting structured observability events for agent lifecycle (start/complete/fail), tool calls, review cycle decisions, and pipeline stage transitions to Redis pub/sub
   attributes:
     type: custom
     libraryName: monitoring.observability

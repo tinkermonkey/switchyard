@@ -5,9 +5,7 @@ data-store.retentionpolicy.elasticsearch-7-day-ilm:
   type: retentionpolicy
   layer_id: data-store
   name: Elasticsearch 7-Day ILM
-  description: "ILM policy applied to pipeline-runs, agent-events,
-    decision-events, and task-metrics indices: hot phase immediate, warm at 3
-    days, delete at 7 days"
+  description: "ILM policy applied to pipeline-runs, agent-events, decision-events, and task-metrics indices: hot phase immediate, warm at 3 days, delete at 7 days"
   attributes:
     targetCollection: orchestrator-pipeline-runs
     retentionDuration: 7d
@@ -28,8 +26,7 @@ data-store.retentionpolicy.repair-cycle-result-24h-ttl:
   type: retentionpolicy
   layer_id: data-store
   name: Repair Cycle Result 24h TTL
-  description: Redis TTL of 86400 seconds (24 hours) on repair cycle result keys;
-    auto-expires results after orchestrator has had time to read them
+  description: Redis TTL of 86400 seconds (24 hours) on repair cycle result keys; auto-expires results after orchestrator has had time to read them
   attributes:
     targetCollection: repair_cycle_results
     retentionDuration: 24h

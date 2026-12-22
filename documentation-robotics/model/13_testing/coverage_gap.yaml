@@ -5,9 +5,7 @@ testing.coveragegap.no-git-hub-api-integration-tests-in-ci:
   type: coveragegap
   layer_id: testing
   name: No GitHub API Integration Tests in CI
-  description: Integration tests for GitHub GraphQL queries and board
-    reconciliation require live GitHub API access; not safe to run in standard
-    CI without dedicated test org
+  description: Integration tests for GitHub GraphQL queries and board reconciliation require live GitHub API access; not safe to run in standard CI without dedicated test org
   attributes:
     severity: medium
     affectedRequirements: GitHub project board reconciliation, label management

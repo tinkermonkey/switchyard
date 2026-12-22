@@ -5,9 +5,7 @@ ux.uxspec.dashboard-ux-spec:
   type: uxspec
   layer_id: ux
   name: Dashboard UX Spec
-  description: "UX specification for the main dashboard: three-panel layout with
-    header stats, central pipeline flow graph, and side panels for active
-    agents, logs, and workspace status"
+  description: "UX specification for the main dashboard: three-panel layout with header stats, central pipeline flow graph, and side panels for active agents, logs, and workspace status"
   attributes:
     version: "1.0"
     title: Dashboard

@@ -5,9 +5,7 @@ apm.metricconfiguration.task-execution-metrics:
   type: metricconfiguration
   layer_id: apm
   name: Task Execution Metrics
-  description: MetricsCollector writes task_metrics to Elasticsearch
-    orchestrator-task-metrics-{date} index and JSONL backup at
-    orchestrator_data/metrics/task_metrics_{date}.jsonl
+  description: MetricsCollector writes task_metrics to Elasticsearch orchestrator-task-metrics-{date} index and JSONL backup at orchestrator_data/metrics/task_metrics_{date}.jsonl
   attributes:
     serviceName: orchestrator
   source_reference:
